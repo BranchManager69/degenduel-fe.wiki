@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
 * [Architecture Overview](Architecture-Overview)
+* [API Architecture](API-Architecture)
 * [WebSocket System](WebSocket-System)
   * [Unified WebSocket Guide](Unified-WebSocket-Guide)
   * [Topic Reference](WebSocket-Topic-Reference)
